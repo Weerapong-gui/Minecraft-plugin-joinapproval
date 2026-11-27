@@ -26,3 +26,7 @@ approvers:
 ./build.sh /path/to/paper-server-dir   # -> build/JoinApproval.jar
 ```
 Built for Paper 26.3 (Java 25+).
+
+## License
+
+[MIT](LICENSE)
